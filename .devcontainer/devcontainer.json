@@ -4,16 +4,7 @@
         "dockerfile": "Dockerfile",
         "context": ".."
     },
-    "remoteUser": "user",
-    "mounts": [{
-        "source": "${localEnv:HOME}/.ssh",
-        "target": "/home/user/.ssh",
-        "type": "bind"
-    }, {
-        "source": "${localEnv:HOME}/.gnupg",
-        "target": "/home/user/.gnupg",
-        "type": "bind"
-    }],
+    "remoteUser": "ubuntu",
     "customizations": {
         "vscode": {
             "extensions": [
